@@ -16,4 +16,4 @@ permissions: {}
 
 jobs:
   linux_nix:
-    uses: SpiralP/github-reusable-workflows/.github/workflows/build.yml@b3a751f4bd1378f5a68fbe7a8aac8cd8f9cb664c # main
+    uses: SpiralP/github-reusable-workflows/.github/workflows/build.yml@d4b8136b3751f9201285d1afcad5a3572b8db55d # main
